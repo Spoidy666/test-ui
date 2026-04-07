@@ -144,7 +144,7 @@ class _GoogleAvatar extends StatelessWidget {
     final cs = Theme.of(context).colorScheme;
     return CircleAvatar(
       radius: 12,
-      backgroundColor: cs.primary.withOpacity(0.2),
+      backgroundColor: cs.primary.withValues(alpha: 0.2),
       child: Text(
         email[0].toUpperCase(),
         style: TextStyle(
@@ -181,7 +181,7 @@ class ProfileAvatarPicker extends StatelessWidget {
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
                   border: Border.all(
-                    color: cs.outline.withOpacity(0.3),
+                    color: cs.outline.withValues(alpha: 0.3),
                     width: 2,
                   ),
                   color: cs.surfaceContainerHighest,
@@ -192,7 +192,7 @@ class ProfileAvatarPicker extends StatelessWidget {
                     : Icon(
                         Icons.person_rounded,
                         size: 40,
-                        color: cs.onSurface.withOpacity(0.3),
+                        color: cs.onSurface.withValues(alpha: 0.3),
                       ),
               ),
               Positioned(
@@ -217,8 +217,6 @@ class ProfileAvatarPicker extends StatelessWidget {
           ),
         ),
         const SizedBox(width: 18),
-
-        // Text info
         Expanded(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -231,7 +229,7 @@ class ProfileAvatarPicker extends StatelessWidget {
               Text(
                 'Upload a professional logo or profile picture (JPG, PNG)',
                 style: tt.bodySmall?.copyWith(
-                  color: cs.onSurface.withOpacity(0.5),
+                  color: cs.onSurface.withValues(alpha: 0.5),
                   height: 1.5,
                 ),
               ),
@@ -281,7 +279,7 @@ class SocialProfileField extends StatelessWidget {
           decoration: InputDecoration(
             hintText: hint,
             hintStyle: tt.bodyMedium?.copyWith(
-              color: cs.onSurface.withOpacity(0.3),
+              color: cs.onSurface.withValues(alpha: 0.3),
             ),
             prefixIcon: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 12),
@@ -289,7 +287,7 @@ class SocialProfileField extends StatelessWidget {
                 width: 28,
                 height: 28,
                 decoration: BoxDecoration(
-                  color: iconColor.withOpacity(0.15),
+                  color: iconColor.withValues(alpha: 0.15),
                   borderRadius: BorderRadius.circular(7),
                 ),
                 child: Icon(icon, size: 15, color: iconColor),
@@ -308,21 +306,21 @@ class SocialProfileField extends StatelessWidget {
             border: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
               borderSide: BorderSide(
-                color: cs.outline.withOpacity(0.3),
+                color: cs.outline.withValues(alpha: 0.3),
                 width: 1,
               ),
             ),
             enabledBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
               borderSide: BorderSide(
-                color: cs.outline.withOpacity(0.3),
+                color: cs.outline.withValues(alpha: 0.3),
                 width: 1,
               ),
             ),
             focusedBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(12),
               borderSide: BorderSide(
-                color: iconColor.withOpacity(0.7),
+                color: iconColor.withValues(alpha: 0.7),
                 width: 1.5,
               ),
             ),

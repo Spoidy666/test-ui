@@ -6,7 +6,7 @@ class FeatureCard extends StatefulWidget {
   final String title;
   final String description;
   final String actionLabel;
-  final VoidCallback? onAction;
+  final VoidCallback? ontap;
 
   const FeatureCard({
     super.key,
@@ -15,7 +15,7 @@ class FeatureCard extends StatefulWidget {
     required this.title,
     required this.description,
     required this.actionLabel,
-    this.onAction,
+    this.ontap,
   });
 
   @override
@@ -34,7 +34,7 @@ class _FeatureCardState extends State<FeatureCard> {
       onTapDown: (_) => setState(() => _pressed = true),
       onTapUp: (_) {
         setState(() => _pressed = false);
-        widget.onAction?.call();
+        widget.ontap?.call();
       },
       onTapCancel: () => setState(() => _pressed = false),
       child: AnimatedContainer(
@@ -45,63 +45,53 @@ class _FeatureCardState extends State<FeatureCard> {
           borderRadius: BorderRadius.circular(20),
           border: Border.all(
             color: _pressed
-                ? cs.primary.withOpacity(0.4)
-                : cs.outline.withOpacity(0.3),
+                ? cs.primary.withValues(alpha: 0.4)
+                : cs.outline.withValues(alpha: 0.3),
             width: 1,
           ),
         ),
         child: Stack(
           clipBehavior: Clip.hardEdge,
           children: [
-            // Background icon
             Positioned(
               right: -20,
               bottom: -20,
               child: Icon(
                 widget.backgroundIcon,
                 size: 110,
-                color: cs.onSurface.withOpacity(0.05),
+                color: cs.onSurface.withValues(alpha: 0.05),
               ),
             ),
-
-            // Content
             Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Icon box
                 Container(
                   width: 46,
                   height: 46,
                   decoration: BoxDecoration(
-                    color: cs.primary.withOpacity(0.12),
+                    color: cs.primary.withValues(alpha: 0.12),
                     borderRadius: BorderRadius.circular(12),
                     border: Border.all(
-                      color: cs.primary.withOpacity(0.25),
+                      color: cs.primary.withValues(alpha: 0.25),
                       width: 1,
                     ),
                   ),
                   child: Icon(widget.icon, size: 20, color: cs.primary),
                 ),
                 const SizedBox(height: 18),
-
-                // Title
                 Text(
                   widget.title,
                   style: tt.titleLarge?.copyWith(fontWeight: FontWeight.w700),
                 ),
                 const SizedBox(height: 8),
-
-                // Description
                 Text(
                   widget.description,
                   style: tt.bodyMedium?.copyWith(
-                    color: cs.onSurface.withOpacity(0.6),
+                    color: cs.onSurface.withValues(alpha: 0.6),
                     height: 1.6,
                   ),
                 ),
                 const SizedBox(height: 18),
-
-                // Action row
                 Row(
                   children: [
                     Text(

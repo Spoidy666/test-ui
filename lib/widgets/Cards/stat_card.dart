@@ -28,7 +28,7 @@ class StatCard extends StatelessWidget {
       decoration: BoxDecoration(
         color: cs.surfaceContainer,
         borderRadius: BorderRadius.circular(16),
-        border: Border.all(color: cs.outline.withOpacity(0.3), width: 1),
+        border: Border.all(color: cs.outline.withValues(alpha: 0.3), width: 1),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -39,12 +39,12 @@ class StatCard extends StatelessWidget {
               Text(
                 label,
                 style: tt.labelSmall?.copyWith(
-                  color: cs.onSurface.withOpacity(0.5),
+                  color: cs.onSurface.withValues(alpha: 0.5),
                   letterSpacing: 1.1,
                   fontWeight: FontWeight.w600,
                 ),
               ),
-              Icon(icon, size: 16, color: cs.onSurface.withOpacity(0.3)),
+              Icon(icon, size: 16, color: cs.onSurface.withValues(alpha: 0.3)),
             ],
           ),
           const SizedBox(height: 12),
@@ -68,7 +68,7 @@ class StatCard extends StatelessWidget {
                 shape: BoxShape.circle,
                 boxShadow: [
                   BoxShadow(
-                    color: color.withOpacity(0.45),
+                    color: color.withValues(alpha: 0.45),
                     blurRadius: 6,
                     spreadRadius: 1,
                   ),

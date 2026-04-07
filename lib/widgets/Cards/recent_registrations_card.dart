@@ -16,7 +16,7 @@ class RecentRegistrationsCard extends StatelessWidget {
       decoration: BoxDecoration(
         color: cs.surfaceContainer,
         borderRadius: BorderRadius.circular(16),
-        border: Border.all(color: cs.outline.withOpacity(0.25), width: 1),
+        border: Border.all(color: cs.outline.withValues(alpha: 0.25), width: 1),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -58,16 +58,7 @@ class RecentRegistrationsCard extends StatelessWidget {
                 Text(
                   'Waiting for your first ticket!',
                   style: tt.bodySmall?.copyWith(
-                    color: cs.onSurface.withOpacity(0.45),
-                  ),
-                ),
-                const SizedBox(width: 6),
-                Container(
-                  width: 10,
-                  height: 10,
-                  decoration: const BoxDecoration(
-                    color: Color(0xFFFF4D6D),
-                    shape: BoxShape.circle,
+                    color: cs.onSurface.withValues(alpha: 0.45),
                   ),
                 ),
               ],

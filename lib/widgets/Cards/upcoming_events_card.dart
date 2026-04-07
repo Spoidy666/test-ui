@@ -17,7 +17,7 @@ class UpcomingEventsCard extends StatelessWidget {
       decoration: BoxDecoration(
         color: cs.surfaceContainer,
         borderRadius: BorderRadius.circular(16),
-        border: Border.all(color: cs.outline.withOpacity(0.25), width: 1),
+        border: Border.all(color: cs.outline.withValues(alpha: 0.25), width: 1),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -52,7 +52,7 @@ class UpcomingEventsCard extends StatelessWidget {
                   ),
                   decoration: BoxDecoration(
                     border: Border.all(
-                      color: cs.primary.withOpacity(0.4),
+                      color: cs.primary.withValues(alpha: 0.4),
                       width: 1,
                     ),
                     borderRadius: BorderRadius.circular(6),
@@ -77,7 +77,7 @@ class UpcomingEventsCard extends StatelessWidget {
                 Icon(
                   Icons.calendar_month_outlined,
                   size: 48,
-                  color: cs.onSurface.withOpacity(0.2),
+                  color: cs.onSurface.withValues(alpha: 0.2),
                 ),
                 const SizedBox(height: 14),
                 Text(
@@ -91,7 +91,7 @@ class UpcomingEventsCard extends StatelessWidget {
                 Text(
                   'Time to create something big!',
                   style: tt.bodySmall?.copyWith(
-                    color: cs.onSurface.withOpacity(0.45),
+                    color: cs.onSurface.withValues(alpha: 0.45),
                   ),
                 ),
                 const SizedBox(height: 20),

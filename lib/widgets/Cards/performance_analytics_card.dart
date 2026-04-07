@@ -14,7 +14,7 @@ class PerformanceAnalyticsCard extends StatelessWidget {
       decoration: BoxDecoration(
         color: cs.surfaceContainer,
         borderRadius: BorderRadius.circular(16),
-        border: Border.all(color: cs.outline.withOpacity(0.25), width: 1),
+        border: Border.all(color: cs.outline.withValues(alpha: 0.25), width: 1),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -43,7 +43,7 @@ class PerformanceAnalyticsCard extends StatelessWidget {
                 ),
                 decoration: BoxDecoration(
                   border: Border.all(
-                    color: cs.primary.withOpacity(0.4),
+                    color: cs.primary.withValues(alpha: 0.4),
                     width: 1,
                   ),
                   borderRadius: BorderRadius.circular(6),
@@ -65,7 +65,7 @@ class PerformanceAnalyticsCard extends StatelessWidget {
             decoration: BoxDecoration(borderRadius: BorderRadius.circular(10)),
             child: CustomPaint(
               painter: _DottedGridPainter(
-                color: cs.onSurface.withOpacity(0.08),
+                color: cs.onSurface.withValues(alpha: 0.08),
               ),
               child: const SizedBox.expand(),
             ),

@@ -5,8 +5,8 @@ import 'package:test_ui/widgets/hero_banner.dart';
 import 'package:test_ui/widgets/quick_integration_section.dart';
 import 'package:test_ui/widgets/section_header.dart';
 
-class HomePage extends StatelessWidget {
-  const HomePage({super.key});
+class ApiPage extends StatelessWidget {
+  const ApiPage({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -21,12 +21,12 @@ class HomePage extends StatelessWidget {
           const SizedBox(height: 26),
           _FeatureCardsSection(),
           const SizedBox(height: 26),
-          const SectionHeader(
-            icon: Icons.code_rounded,
-            title: 'Quick Integration',
-          ),
-          const SizedBox(height: 14),
-          const QuickIntegrationSection(),
+          // const SectionHeader(
+          //   icon: Icons.code_rounded,
+          //   title: 'Quick Integration',
+          // ),
+          // const SizedBox(height: 14),
+          // const QuickIntegrationSection(),
         ],
       ),
     );
@@ -83,7 +83,7 @@ class _FeatureCardsSection extends StatelessWidget {
           description:
               'Generate, revoke, and manage secure access tokens for your external applications with fine-grained control.',
           actionLabel: 'Manage Keys',
-          onAction: () {},
+          ontap: () {},
         ),
         const SizedBox(height: 12),
         FeatureCard(
@@ -93,7 +93,7 @@ class _FeatureCardsSection extends StatelessWidget {
           description:
               'Test endpoints safely and view live data responses in an interactive sandbox environment before deploying.',
           actionLabel: 'Launch Sandbox',
-          onAction: () {},
+          ontap: () {},
         ),
       ],
     );

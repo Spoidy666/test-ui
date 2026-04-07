@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:test_ui/pages/nav_bar_pages/dashboard.dart';
-import 'package:test_ui/pages/nav_bar_pages/home_page.dart';
+import 'package:test_ui/pages/nav_bar_pages/api_page.dart';
 import 'package:test_ui/pages/nav_bar_pages/profile_page.dart';
 import 'package:test_ui/settings/settings_page.dart';
 import 'package:test_ui/widgets/Custom/custom_appbar.dart';
@@ -18,7 +18,7 @@ class _MainPageState extends State<MainPage> {
 
   final pages = [
     DashboardPage(),
-    HomePage(),
+    ApiPage(),
     Center(child: Text("Notifications")),
     ProfilePage(),
   ];
