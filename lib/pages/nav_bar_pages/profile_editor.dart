@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:test_ui/widgets/labeled_text_field.dart';
 
-class ProfilePage extends StatefulWidget {
-  const ProfilePage({super.key});
+class ProfileEditor extends StatefulWidget {
+  const ProfileEditor({super.key});
 
   @override
-  State<ProfilePage> createState() => _ProfilePageState();
+  State<ProfileEditor> createState() => _ProfileEditorState();
 }
 
-class _ProfilePageState extends State<ProfilePage> {
+class _ProfileEditorState extends State<ProfileEditor> {
   final _displayNameController = TextEditingController(text: 'USer');
   final _phoneController = TextEditingController();
   final _bioController = TextEditingController();

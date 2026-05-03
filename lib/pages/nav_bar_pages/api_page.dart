@@ -21,12 +21,7 @@ class ApiPage extends StatelessWidget {
           const SizedBox(height: 26),
           _FeatureCardsSection(),
           const SizedBox(height: 26),
-          // const SectionHeader(
-          //   icon: Icons.code_rounded,
-          //   title: 'Quick Integration',
-          // ),
-          // const SizedBox(height: 14),
-          // const QuickIntegrationSection(),
+          
         ],
       ),
     );
